@@ -1,51 +1,51 @@
 {
-  "generated_at": "2027-01-01T10:59:27.972Z",
+  "generated_at": "2027-01-02T10:16:47.090Z",
   "datasets": {
     "slots": {
       "rows": 8754,
-      "fetched_at": "2027-01-01T10:56:40.270Z",
+      "fetched_at": "2027-01-02T10:14:23.563Z",
       "source": "https://kartta.hel.fi/ws/geoserver/avoindata/wfs (avoindata:Pysakointipaikat_alue)",
       "licence": "CC BY 4.0, Helsingin kaupunki",
-      "source_updated": "2026-12-31"
+      "source_updated": "2027-01-01"
     },
     "violations": {
       "rows": 165724,
-      "fetched_at": "2027-01-01T10:58:55.287Z",
+      "fetched_at": "2027-01-02T10:16:15.129Z",
       "source": "https://kartta.hel.fi/ws/geoserver/avoindata/wfs (avoindata:Pysakointivirheet)",
       "licence": "CC BY 4.0, Helsingin kaupunki",
       "years": "2023"
     },
     "hubi": {
       "rows": 1830,
-      "fetched_at": "2027-01-01T10:56:47.657Z",
+      "fetched_at": "2027-01-02T10:14:30.442Z",
       "source": "https://pubapi.parkkiopas.fi/public/v1/parking_area/",
       "licence": "Parkkihubi / Helsingin kaupunki (avoin rajapinta)"
     },
     "signs": {
       "rows": 19595,
-      "fetched_at": "2027-01-01T10:59:11.284Z",
+      "fetched_at": "2027-01-02T10:16:28.830Z",
       "source": "https://avoinapi.vaylapilvi.fi/vaylatiedot/digiroad/ows (dr_liikennemerkit)",
       "licence": "CC BY 4.0, Väylävirasto / Digiroad",
       "source_updated": "2026-09-18"
     },
     "liipi": {
       "rows": 784,
-      "fetched_at": "2027-01-01T10:59:13.426Z",
+      "fetched_at": "2027-01-02T10:16:30.912Z",
       "source": "https://parking.fintraffic.fi/api/v1/facilities.geojson",
       "licence": "CC BY 4.0, Fintraffic"
     },
     "espoo": {
       "rows": 494,
-      "fetched_at": "2027-01-01T10:56:41.379Z",
+      "fetched_at": "2027-01-02T10:14:24.482Z",
       "source": "https://kartat.espoo.fi/teklaogcweb/wfs.ashx (GIS:PKSEspooPysakointialueet)",
       "licence": "CC BY 4.0, Espoon kaupunki"
     },
     "osm": {
       "rows": 49211,
-      "fetched_at": "2027-01-01T10:59:21.272Z",
+      "fetched_at": "2027-01-02T10:16:37.974Z",
       "source": "https://overpass-api.de/api/interpreter (amenity=parking, Finland)",
       "licence": "ODbL 1.0, © OpenStreetMap contributors",
-      "source_updated": "2027-01-01T10:57:48Z",
+      "source_updated": "2027-01-02T10:15:40Z",
       "venues_checked": 195,
       "venues_with_parking_within_1km": 193
     }
